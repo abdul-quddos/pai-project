@@ -258,7 +258,7 @@ for i in range(n_classes):
     print()
 
 print("\n" + "-" * 60)
-print(f"Final Accuracy(test): {test_acc * 100:.2f}%")
+print(f"Final Accuracy: {test_acc * 100:.2f}%")
 print("-" * 60)
 
 model_data = {
